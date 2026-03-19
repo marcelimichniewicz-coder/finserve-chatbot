@@ -71,7 +71,6 @@ The app will open in your browser at `http://localhost:8501`.
 
 ## Extensions (given more time)
 
-- Replace keyword retrieval with vector embeddings (e.g. `sentence-transformers` + `pgvector`)
 - Connect to a real CRM to fetch live client data (application status, account details)
 - Add ticket logging — every conversation saved to a database with escalation flag
 - Agent dashboard — human agents see escalated conversations with full context summary
